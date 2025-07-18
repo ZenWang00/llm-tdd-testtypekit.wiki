@@ -20,3 +20,12 @@
 ### Timeline
 Estimated duration: **3–5 days** for both tasks
 ## Paper Discussion
+### Key Takeaways and Ideas Worth Adapting:
+1. Manual Task Subset Selection
+* The authors manually selected a subset of HumanEval tasks that were especially suitable for test-driven generation.
+* This suggests that I should consider curating a focused set of tasks (e.g., from MBPP or HumanEval) where different test types (boundary, exception, etc.) are expected to matter significantly.
+
+2. Failure-Driven Prompt Iteration
+* TiCoder introduces a feedback loop where test failures are used to improve subsequent prompts or completions.
+* While I may not implement full interaction cycles, their categorization of failure types (e.g., off-by-one, logic error) can inspire a failure taxonomy in my evaluation stage.
+
