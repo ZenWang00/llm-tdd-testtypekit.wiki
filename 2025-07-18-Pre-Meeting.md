@@ -1,11 +1,11 @@
 ## Last Phase Summary
 ### Completed Work
 1. Set Up Project Environment
-2. Run locally, integrate humaneval and langchain, then add the evaluation procedure to the github pipeline.
+2. Run locally, integrate humaneval with langchain, then add the evaluation procedure to the github pipeline.
 
 ### Issues Encountered
 1. VPN is not stable
-2. The ultimate evaluation result of humaneval is low accuracy, and the prompt should be changed later.
+2. The ultimate evaluation result of humaneval is low accuracy(**5%**), and the prompt should be changed later.
 3. Discovered a version dependency conflict issue, which is now resolved by lowering the version.
 
 ### Completed Kanban Tasks
@@ -15,4 +15,7 @@
 - [#4](https://github.com/ZenWang00/llm-tdd-testtypekit/issues/4): [Bug]Vesion issue
 
 ## Next Phase Plan
+1. Improve HumanEval pass rate to approximately **40%**
+2. Set up and run MBPP benchmark and Achieve initial pass rate of **40%** through prompt tuning
+
 ## Paper Discussion
