@@ -17,5 +17,6 @@
 ## Next Phase Plan
 1. Improve HumanEval pass rate to approximately **40%**
 2. Set up and run MBPP benchmark and Achieve initial pass rate of **40%** through prompt tuning
-
+### Timeline
+Estimated duration: **3–5 days** for both tasks
 ## Paper Discussion
