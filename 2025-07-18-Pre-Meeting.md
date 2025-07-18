@@ -18,7 +18,7 @@
 1. Improve HumanEval pass rate to approximately **40%**
 2. Set up and run MBPP benchmark and Achieve initial pass rate of **40%** through prompt tuning
 ### Timeline
-Estimated duration: **3–5 days** for both tasks
+Estimated duration: **3–5 days** for all tasks
 ## Paper Discussion
 ### Key Takeaways and Ideas Worth Adapting:
 1. Manual Task Subset Selection
