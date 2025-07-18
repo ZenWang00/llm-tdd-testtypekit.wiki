@@ -30,3 +30,9 @@ Estimated duration: **5 days** for all tasks
 * TiCoder introduces a feedback loop where test failures are used to improve subsequent prompts or completions.
 * While I may not implement full interaction cycles, their categorization of failure types (e.g., off-by-one, logic error) can inspire a failure taxonomy in my evaluation stage.
 
+3. Custom Dataset Construction
+- The authors built a small custom dataset to test scenarios where test-driven prompting is expected to work well.
+- This gave them more control over task characteristics (e.g., logic complexity, presence of edge cases), allowing for more focused evaluations.
+- For my project, this suggests that in addition to using HumanEval and MBPP, I might consider creating a **small handcrafted task set** where each test type is expected to play a distinct role.
+- This can help validate whether certain test types (e.g., property-based vs boundary) provide more value depending on the task structure.
+
