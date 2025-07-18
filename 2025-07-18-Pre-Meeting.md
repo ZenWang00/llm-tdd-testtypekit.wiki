@@ -19,7 +19,7 @@
 2. Set up and run MBPP benchmark and Achieve initial pass rate of **40%** through prompt tuning
 3. Prompt process design: Use Prompt + Test → Code to generate the flow
 ### Timeline
-Estimated duration: **3–5 days** for all tasks
+Estimated duration: **5 days** for all tasks
 ## Paper Discussion
 ### Key Takeaways and Ideas Worth Adapting:
 1. Manual Task Subset Selection
