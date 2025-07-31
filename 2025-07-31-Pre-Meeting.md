@@ -49,3 +49,7 @@ Impact: Incorrect string processing results
 ### Key Takeaways and Ideas Worth Adapting:
 1. Compared with manual selection, calculating Scoring Consensus Sets is more suitable for scenarios with a large number of complex tests.
 2. My evaluation metrics or test analysis could benefit from adopting this common idea of modeling code–test interactions as a result matrix and applying grouping-based reasoning over it. While I can leverage this shared framework, I may also explore alternative mathematical methods (e.g., information-theoretic measures, graph partitioning, or clustering techniques) to define new metrics or gain additional insights into test effectiveness.
+3.  Incorporate TDD-specific characteristics:
+* Simulate iterative TDD cycles (test → code → feedback → fix).
+* Evaluate incremental test additions and their marginal effect on solution quality.
+* Measure how tests constrain and align the solution space (reduce diversity of wrong solutions).
