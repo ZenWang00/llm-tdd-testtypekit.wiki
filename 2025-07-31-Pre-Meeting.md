@@ -48,4 +48,4 @@ Impact: Incorrect string processing results
 ## Paper Discussion
 ### Key Takeaways and Ideas Worth Adapting:
 1. Compared with manual selection, calculating Scoring Consensus Sets is more suitable for scenarios with a large number of complex tests.
-2. From these papers, I see a key takeaway: my evaluation metrics or test analysis could benefit from adopting this common idea of modeling code–test interactions as a result matrix and applying grouping-based reasoning over it. While I can leverage this shared framework, I may also explore alternative mathematical methods (e.g., information-theoretic measures, graph partitioning, or clustering techniques) to define new metrics or gain additional insights into test effectiveness.
+2. My evaluation metrics or test analysis could benefit from adopting this common idea of modeling code–test interactions as a result matrix and applying grouping-based reasoning over it. While I can leverage this shared framework, I may also explore alternative mathematical methods (e.g., information-theoretic measures, graph partitioning, or clustering techniques) to define new metrics or gain additional insights into test effectiveness.
