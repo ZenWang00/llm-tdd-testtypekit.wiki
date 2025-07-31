@@ -3,8 +3,10 @@
 1. Improve HumanEval pass rate to 20%
 2. MBPP Evaluation Integration and Development
 3. MBPP pass rate to 44%
+
 ### Issues Encountered
-1. A large number of code formatting issues are difficult to fix uniformly, as well as some minor syntax errors. The accuracy rate after manual repair is close to 90%.
+1. Requests for datasets from the authors of the article have not been responded to.
+2. A large number of code formatting issues are difficult to fix uniformly, as well as some minor syntax errors. The accuracy rate after manual repair is close to 90%.
 ### MBPP Format Issues
 1. Function Name Mismatch
 Problem: Generated function names don't match test case function names
@@ -37,11 +39,11 @@ Impact: Logical errors causing test failures
 Problem: Incorrect use of split/join operations
 Impact: Incorrect string processing results
 
-2. Requests for datasets from the authors of the article have not been responded to.
 ### Completed Kanban Tasks
 - [#5](https://github.com/ZenWang00/llm-tdd-testtypekit/issues/5): Improve HumanEval pass rate
 - [#6](https://github.com/ZenWang00/llm-tdd-testtypekit/issues/6): MBPP Evaluation Integration and Development
 ## Next Phase Plan
-Focus on solving grammatical details
+1. Focus on solving grammatical details
+
 ## Paper Discussion
 ### Key Takeaways and Ideas Worth Adapting:
