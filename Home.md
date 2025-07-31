@@ -2,4 +2,4 @@ Welcome to the llm-tdd-testtypekit wiki!
 
 # Meeting Notes
 - [2025-07-18 Pre-Meeting](2025-07-18-Pre-Meeting)
-- [2025-07-18 Meeting](2025-07-18-Meeting)
+- [2025-07-31 Pre-Meeting](2025-07-32-Pre-Meeting)
