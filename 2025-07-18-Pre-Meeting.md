@@ -15,8 +15,8 @@
 - [#4](https://github.com/ZenWang00/llm-tdd-testtypekit/issues/4): [Bug]Vesion issue
 
 ## Next Phase Plan
-1. Improve HumanEval pass rate to approximately **40%**
-2. Set up and run MBPP benchmark and Achieve initial pass rate of **40%** through prompt tuning
+1. Improve HumanEval pass rate to approximately **80%**
+2. Set up and run MBPP benchmark and Achieve initial pass rate of **80%** through prompt tuning
 3. Prompt process design: Use Prompt + Test → Code to generate the flow
 ### Timeline
 Estimated duration: **5 days** for all tasks
