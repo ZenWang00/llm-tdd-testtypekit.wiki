@@ -44,7 +44,7 @@ Impact: Incorrect string processing results
 - [#6](https://github.com/ZenWang00/llm-tdd-testtypekit/issues/6): MBPP Evaluation Integration and Development
 ## Next Phase Plan
 1. Focus on solving grammatical details
-
+2. Design use case verification framework
 ## Paper Discussion
 ### Key Takeaways and Ideas Worth Adapting:
 1. Compared with manual selection, calculating Scoring Consensus Sets is more suitable for scenarios with a large number of complex tests.
